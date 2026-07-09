@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+
+/* App-wide defaults; everything else is styled with Tailwind utilities. */
+body {
+  margin: 0;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  background-color: #020617; /* matches the slate-950 gradient edge */
+  -webkit-font-smoothing: antialiased;
+}
