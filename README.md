@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/madebymarko/weather-forecast/actions/workflows/ci.yml/badge.svg)](https://github.com/madebymarko/weather-forecast/actions/workflows/ci.yml)
 
+**[Live demo](https://weather-forecast-topaz-beta.vercel.app)**
+
 A fully static weather dashboard built with **React + TypeScript + Vite** and styled with **Tailwind CSS v4**. All data comes from the free [Open-Meteo API](https://open-meteo.com/) — no API key, no backend.
 
 ![City cards with current conditions](docs/screenshots/home.png)
